@@ -20,6 +20,15 @@ export const site = {
   founderLinkedin: 'https://www.linkedin.com/in/habibsalimov/',
   github: 'https://github.com/alomat-llc',
   markets: ['Uzbekistan', 'Global'],
+  /** Operating address: where the business is run (not the registered agent). */
+  address: {
+    street: 'Cumhuriyet Mah. Safak Sok. Isikkale 5 Blok 6E D:10',
+    locality: 'Nilufer',
+    region: 'Bursa',
+    postalCode: '16140',
+    country: 'Turkiye',
+    countryCode: 'TR',
+  },
 } as const;
 
 const APP_SIGN_IN = 'https://app-staging.alomattech.com/sign-in';
