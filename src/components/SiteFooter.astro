@@ -12,7 +12,12 @@ const year = new Date().getFullYear();
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="copyright">© {year} Alomat LLC</p>
+    <div class="footer-company">
+      <p class="copyright">© {year} Alomat LLC</p>
+      <address>
+        {`${site.address.street}, ${site.address.postalCode} ${site.address.locality}/${site.address.region}, ${site.address.country}`}
+      </address>
+    </div>
     <nav aria-label={t.footer.label}>
       <a href={appUrl(lang)}>{t.hero.open}</a>
       <a href="/privacy" hreflang="en">{t.footer.privacy}</a>
